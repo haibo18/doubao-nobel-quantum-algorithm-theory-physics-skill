@@ -1,0 +1,12 @@
+[package]
+name = "doubao-nobel-quantum-algorithm-theory-physics-skill"
+version = "0.1.0"
+authors = ["haibo18"]
+license = "Apache-2.0"
+description = "Nobel-candidate topic: quantum algorithms and the theory of quantum computation"
+
+[[lean_lib]]
+name = "NobelDaily"
+
+[[defaultTargets]]
+defaultTarget = "NobelDaily"
